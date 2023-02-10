@@ -8,7 +8,10 @@ First, gather the date and time (in UTC!) of when the crash occurred - two good 
 
 Then, log in:
 - Go to https://dsjupyterhub.mtholyoke.edu (or whichever hub you want to investigate) and log in as yourself.
-- TODO
+- From the "New v" button, select "Terminal"
+- You're in!
+
+**Note:** You will have to be configured as an admin in order to run `sudo`.
 
 These systems are configured to centralize their logs, and those logs can be viewed using a command called `journalctl`.
 
