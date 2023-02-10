@@ -6,6 +6,10 @@
 
 First, gather the date and time (in UTC!) of when the crash occurred - two good datestamps to try to have are the time that the error was noticed and the time that the system recovered.
 
+Then, log in:
+- Go to https://dsjupyterhub.mtholyoke.edu (or whichever hub you want to investigate) and log in as yourself.
+- TODO
+
 These systems are configured to centralize their logs, and those logs can be viewed using a command called `journalctl`.
 
 ## All logs
