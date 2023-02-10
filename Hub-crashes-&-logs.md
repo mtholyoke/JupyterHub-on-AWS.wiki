@@ -4,7 +4,7 @@
 
 # Looking around
 
-First, gather the date and time (in UTC!) of when the crash occurred - two good datestamps to try to have are the time that the error was noticed and the time that the system recovered.
+First, gather the date and time (in UTC - [here's a random Eastern time <-> UTC time converter](https://www.timeanddate.com/worldclock/converter.html?iso=20230210T150000&p1=1440&p2=tz_et)!) of when the crash occurred - two good datestamps to try to have are the time that the error was noticed and the time that the system recovered. When looking in the logs, you may need to start looking a little earlier than when the error was detected in order to see/understand what happened (I dunno, like half an hour or so).
 
 Then, log in:
 - Go to https://dsjupyterhub.mtholyoke.edu (or whichever hub you want to investigate) and log in as yourself.
@@ -56,6 +56,11 @@ If you see a UUID in a log message (like `Oct 04 18:39:14 ip-172-31-76-2 kernel:
 ```bash
 id -nu UUID
 ```
+
+## Things that _might_ be flags for an issue:
+- `-- Boot <some hash> --`: the system rebooted
+- `SIG`something: A low-level system signal was thrown. Usually something like `SIGABRT` or `SIGTERM`.
+- `Out of memory: Killed process` or `oom-kill`: Usually this is some notebook that went out of control, but the system or resource limits caught it and killed it before it could take over the entire system.
 
 # Real-time debugging
 `top` or `htop` can be useful for real-time monitoring of processes, users, and resource utilization.
