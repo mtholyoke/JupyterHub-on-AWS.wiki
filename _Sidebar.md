@@ -4,5 +4,6 @@
 (Creating an instance on AWS)](https://github.com/mtholyoke/JupyterHub-on-AWS/wiki/JupyterHub-on-AWS-at-MHC)
   * [Resourcing Hubs](https://github.com/mtholyoke/JupyterHub-on-AWS/wiki/Resourcing-Hubs)
   * [SSL setup on AWS](https://github.com/mtholyoke/JupyterHub-on-AWS/wiki/SSL_setup_on_aws)
+  * [Setting up RAM monitoring on AWS](https://github.com/mtholyoke/JupyterHub-on-AWS/wiki/Setting-up-RAM-monitoring-on-AWS)
 * Troubleshooting
   * [Hub crashes & logs](https://github.com/mtholyoke/JupyterHub-on-AWS/wiki/Hub-crashes-&-logs)
