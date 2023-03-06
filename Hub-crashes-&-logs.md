@@ -6,6 +6,8 @@
 
 First, gather the date and time (in UTC - [here's a random Eastern time <-> UTC time converter](https://www.timeanddate.com/worldclock/converter.html?iso=20230210T150000&p1=1440&p2=tz_et)!) of when the crash occurred - two good datestamps to try to have are the time that the error was noticed and the time that the system recovered. When looking in the logs, you may need to start looking a little earlier than when the error was detected in order to see/understand what happened (I dunno, like half an hour or so).
 
+Hint: you can see what the server thinks is the current time with `uptime`.
+
 Then, log in:
 - Go to https://dsjupyterhub.mtholyoke.edu (or whichever hub you want to investigate) and log in as yourself.
 - From the "New v" button, select "Terminal"
