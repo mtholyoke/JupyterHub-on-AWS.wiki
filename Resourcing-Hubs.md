@@ -1,6 +1,6 @@
 # Previously deployed VMS
 - **COMSC-243** (fall 2022): 26 users (15 students), `m6g.4xlarge` VM on AWS: 16 cores, 64GB RAM
-- **DATA-113** (spring 2023): ? users (37 students), `m6g.2xlarge` VM on AWS: (presumably) 8 cores, 32GB RAM
+- **DATA-113** (spring 2023): ? users (37 students), `m6g.2xlarge` VM on AWS: (presumably) 8 cores, 32GB RAM. Upgraded on March 4 to `m6g.4xlarge` VM on AWS: 16 cores, 64GB RAM.
 
 Probably these are over-provisioned, especially once we added user-level resource limits to JupyterHub.
 
