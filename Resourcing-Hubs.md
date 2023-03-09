@@ -7,11 +7,23 @@ Probably these are over-provisioned, especially once we added user-level resourc
 # Setting user limits
 We decided to set a 2 CPU, 4GB memory per-user limit. This might still be too high, but it stabilized the COMSC-243 hub almost immediately. ([TLJH documentation for setting user limits](https://tljh.jupyter.org/en/latest/topic/tljh-config.html#tljh-set-user-limits)) was very helpful.
 
+Following a crash in DATA-113, we revisited our assumptions and lowered `limits.memory` to 1G
+
 First, ssh to the server on AWS
 ```bash
 sudo tljh-config show
 sudo tljh-config set limits.cpu 2
-sudo tljh-config set limits.memory 4G
+sudo tljh-config set limits.memory 1G
 sudo tljh-config reload
 sudo tljh-config show
+```
+
+# Setting a server timeout 
+
+JupyterHub can be configured to shut down unused servers after a period of inactivity. We've chosen 5400s (1.5 hours).
+
+```bash
+services:
+  cull:
+    timeout: 5400
 ```
