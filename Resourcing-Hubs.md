@@ -20,7 +20,15 @@ sudo tljh-config show
 
 # Setting a server timeout 
 
-JupyterHub can be configured to shut down unused servers after a period of inactivity. We've chosen 5400s (1.5 hours).
+[By default, JupyterHub will ping the user notebook servers every 60s to check their status. Every server found to be idle for more than 10 minutes will be culled](https://tljh.jupyter.org/en/latest/topic/idle-culler.html#culling-idle-notebook-servers). We configured ours to wait 5400s (1.5 hours) to deal with the realities of teaching (pauses during instruction, etc).
+
+First, ssh to the server on AWS
+```
+sudo tljh-config show
+sudo tljh-config set services.cull.timeout 5400
+sudo tljh-config reload
+sudo tljh-config show
+```
 
 ```bash
 services:
