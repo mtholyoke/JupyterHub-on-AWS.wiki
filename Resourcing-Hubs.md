@@ -18,6 +18,8 @@ sudo tljh-config reload
 sudo tljh-config show
 ```
 
+**Note:** These changes won't take effect for any users with running servers until the server is stopped and restarted. (reference #3 here: [Resize the resources available to your JupyterHub](https://tljh.jupyter.org/en/latest/howto/admin/resize.html).)
+
 # Setting a server timeout 
 
 [By default, JupyterHub will ping the user notebook servers every 60s to check their status. Every server found to be idle for more than 10 minutes will be culled](https://tljh.jupyter.org/en/latest/topic/idle-culler.html#culling-idle-notebook-servers). We configured ours to wait 5400s (1.5 hours) to deal with the realities of teaching (pauses during instruction, etc).
